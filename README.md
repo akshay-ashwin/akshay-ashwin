@@ -33,8 +33,8 @@ Automated video analysis tool that extracts exciting moments from football match
 ## 📫 Let's Connect
 
 - GitHub: [@akshay-ashwin](https://github.com/akshay-ashwin)
-- Email: [your-email@example.com]
-- LinkedIn: [your-linkedin-url]
+- Email: [akshay.kumar1472006@gmail.com](mailto:akshay.kumar1472006@gmail.com)
+- LinkedIn: [linkedin.com/in/akshay-ashwin](https://www.linkedin.com/in/akshay-ashwin-8376
 
 ---
 
