@@ -1,26 +1,33 @@
 ## Hi, I'm Akshay
 
-CS & Business Systems at **KJSCE, Mumbai**. I build backend and AI systems, then test them hard enough to know whether they actually work.
+CS & Business Systems at **KJSCE, Mumbai**. I build backend and AI systems, then attack them with simulations to find out whether they actually hold up.
 
-Interested in AI engineering, fintech, and early-stage startups.
+Looking for **AI engineering · founder's office · early-stage VC** internships for 2027. &nbsp;[LinkedIn →](https://www.linkedin.com/in/akshay-ashwin-83768028a/)
 
 ---
 
-### Projects
+### ⭐ Fair Drop: ticket drops that bots can't win by being fast
 
-**Fair Drop**: anti-bot fair ticketing &nbsp;·&nbsp; *backend owner, team of 3*
+When 500 seats go on sale, the fastest scripts usually take them. In Fair Drop, your chance of a seat depends only on how many verified identities you control, never on how fast or how often you send requests. I owned the backend in a team of 3: one row per seat with atomic claims, guarded state changes, and a random draw whose seed is committed (SHA-256) before registration opens.
 
-- A seat drop where your odds depend only on verified identity, never on how fast or how often you click
-- Simulated 10,000-bot attack on the real backend: bot advantage **9.0× → 0.87×**, **0** oversold or duplicate seats
-- `Python` `FastAPI` `PostgreSQL` `Redis` `Docker`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fairdrop-dark.svg">
+  <img alt="Fair Drop results. Bot advantage: FIFO 9.01×, Fair 0.87×. Seats won by bots: FIFO 34 of 50, Fair 14 of 50. Arrival-order correlation: FIFO 0.65, Fair 0.04. Zero oversold, duplicate or replayed seats in both modes." src="assets/fairdrop-light.svg" width="100%">
+</picture>
 
-**[Nidaan](https://github.com/akshay-ashwin/Nidaan-Agentic-Incident-Response)**: LLM agent for incident response
+`Python` `FastAPI` `PostgreSQL` `Redis` `Docker` · 279 API tests · attack simulator + evaluator built by the team
 
-- Diagnoses and repairs faults in a simulated payment-settlement system, with safety-guarded tools and an independent verifier
+---
+
+### More projects
+
+**[Nidaan](https://github.com/akshay-ashwin/Nidaan-Agentic-Incident-Response)**: LLM agent that runs incident response on a simulated payment-settlement system
+
+- Diagnoses and repairs injected faults through safety-guarded tools; an independent verifier checks every fix
 - Benchmarked against a rule-based runbook and a one-shot LLM planner, with Wilson confidence intervals
 - `Python` `LangGraph` `Groq` `Streamlit`
 
-**[C++ Order Book](https://github.com/akshay-ashwin/cpp-order-book-simulator)**: matching engine
+**[C++ Order Book](https://github.com/akshay-ashwin/cpp-order-book-simulator)**: exchange-style matching engine
 
 - Price-time priority, partial fills, Limit / Market / IOC / FOK orders, GoogleTest suite
 - `C++17` `GoogleTest`
@@ -35,5 +42,3 @@ Interested in AI engineering, fintech, and early-stage startups.
 ---
 
 **Stack:** Python · C++ · SQL · FastAPI · PostgreSQL · Redis · Docker · LangGraph · scikit-learn · Flutter
-
-[LinkedIn](https://www.linkedin.com/in/akshay-ashwin-83768028a/)
