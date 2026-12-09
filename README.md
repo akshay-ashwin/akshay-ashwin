@@ -1,41 +1,20 @@
-### Hi there 👋
+### Akshay Ashwin
 
-I'm Akshay Kumar, a developer passionate about quantitative finance, sports analytics, and building high-performance systems.
+CS & Business Systems at KJSCE, Mumbai. I build systems and then test whether they actually work.
 
-## 🚀 Projects
+**Fair Drop**: anti-bot fair ticketing (backend owner, team of 3)
+Python · FastAPI · PostgreSQL · Redis · Docker
+Seat odds depend only on verified identities, never on request speed. Against a simulated 10,000-bot attack on the real backend, the bot advantage ratio fell from 9.0× (first-come-first-served) to 0.87×, with 0 oversold or duplicate seats.
 
-### 📊 C++ Orderbook
-High-frequency trading matching engine built in C++ with nanosecond-level performance.
-- Lock-free data structures and custom memory allocators
-- Supports Limit, Market, IOC, FOK order types
-- <500ns order insertion, 2M+ orders/second throughput
+**[Nidaan](https://github.com/akshay-ashwin/Nidaan-Agentic-Incident-Response)**: LLM agent for incident response
+LangGraph agent that diagnoses and repairs faults in a simulated payment-settlement system, evaluated against a rule-based runbook and a one-shot LLM planner with Wilson confidence intervals.
 
-### 🤖 AI Stock Screener
-Machine learning-powered stock screening system combining technical analysis with NLP sentiment.
-- XGBoost model trained on 50+ features (technical + fundamental + sentiment)
-- FinBERT integration for financial news sentiment analysis
-- Backtesting engine with realistic transaction cost modeling
-- 62% out-of-sample accuracy, 1.4 Sharpe ratio
+**[C++ order book](https://github.com/akshay-ashwin/cpp-order-book-simulator)**: matching engine
+Price-time priority, partial fills, Limit/Market/IOC/FOK orders, GoogleTest suite.
 
-### ⚽ Football Highlight Extractor
-Automated video analysis tool that extracts exciting moments from football matches.
-- Audio energy analysis (librosa) + camera cut detection (PySceneDetect)
-- Successfully processed 90+ minute World Cup matches
-- Extracted 40 high-quality highlights with smart filtering
+**[AI stock screener](https://github.com/akshay-ashwin/ai-stock-screener)**: plain-English screener for NSE stocks
+Gemini turns a question like "debt-free IT stocks with high ROE" into structured filters, which run over live fundamentals from yfinance.
 
-## 🛠️ Tech Stack
+Also: heatwave early warning (Earth Engine + SHAP) · road-defect detection + OR-Tools crew scheduling (Smart India Hackathon 2026) · football highlight extractor (librosa + PySceneDetect)
 
-**Languages:** Python, C++  
-**ML/Data:** scikit-learn, XGBoost, librosa, PySceneDetect  
-**Systems:** Lock-free programming, memory optimization, low-latency design  
-**Tools:** Git, Docker, Streamlit, Plotly
-
-## 📫 Let's Connect
-
-- GitHub: [@akshay-ashwin](https://github.com/akshay-ashwin)
-- Email: [akshay.kumar1472006@gmail.com](mailto:akshay.kumar1472006@gmail.com)
-- LinkedIn: [linkedin.com/in/akshay-ashwin](https://www.linkedin.com/in/akshay-ashwin-83768028a/)
-
----
-
-⭐ Check out my pinned repositories below!
+[LinkedIn](https://www.linkedin.com/in/akshay-ashwin-83768028a/)
